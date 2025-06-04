@@ -16,8 +16,11 @@ Macchinetta と TERASOLUNA のバージョン対応関係は以下の通りで�
 | 2.3.1             | 5.4.1            |
 | 2.3.2             | 5.4.2            |
 | 2.3.3             | 5.4.3            |
+| 2.3.4             | 5.4.4            |
 | 2.4.0             | 5.5.0            |
 | 2.5.0             | 5.6.0            |
+| 2.6.0             | 5.7.0            |
+
 
 注:
 
@@ -26,8 +29,10 @@ Macchinetta と TERASOLUNA のバージョン対応関係は以下の通りで�
 
 ----
 
+* [2.5.0 (TERASOLUNA-Batch 5.6.0) → 2.6.0 (TERASOLUNA-Batch 5.7.0)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.7.0_ja)
 * [2.4.0 (TERASOLUNA-Batch 5.5.0) → 2.5.0 (TERASOLUNA-Batch 5.6.0)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.6.0_ja)
 * [2.3.1 (TERASOLUNA-Batch 5.4.1) → 2.4.0 (TERASOLUNA-Batch 5.5.0)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.5.0_ja)
+* [2.3.3 (TERASOLUNA-Batch 5.4.3) → 2.3.4 (TERASOLUNA-Batch 5.4.4)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.4.4_ja)
 * [2.3.2 (TERASOLUNA-Batch 5.4.2) → 2.3.3 (TERASOLUNA-Batch 5.4.3)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.4.3_ja)
 * [2.3.1 (TERASOLUNA-Batch 5.4.1) → 2.3.2 (TERASOLUNA-Batch 5.4.2)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.4.2_ja)
 * [2.3.0 (TERASOLUNA-Batch 5.4.0) → 2.3.1 (TERASOLUNA-Batch 5.4.1)](https://github.com/terasoluna-batch/v5-fw/wiki/Migration-Guide-5.4.1_ja)
